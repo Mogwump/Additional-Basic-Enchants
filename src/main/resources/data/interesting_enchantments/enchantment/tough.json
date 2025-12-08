@@ -1,0 +1,35 @@
+{
+    "description": {
+        "translate": "enchatment.interesting_enchantments.tough",
+        "fallback": "Tough"
+    },
+    "supported_items": "#minecraft:enchantable/armor",
+    "weight": 3,
+    "max_level": 2,
+    "min_cost": {
+        "base": 7,
+        "per_level_above_first": 10
+    },
+    "max_cost": {
+        "base": 12,
+        "per_level_above_first": 11
+    },
+    "anvil_cost": 1,
+    "slots": [
+        "armor"
+    ],
+    "effects": {
+        "minecraft:attributes": [
+            {
+                "attribute": "minecraft:armor_toughness",
+                "amount": {
+                    "type": "minecraft:linear",
+                    "base": 1,
+                    "per_level_above_first": 1
+                },
+                "operation":"add_value",
+                "id": "interesting_enchantments:tough_enchantment"
+            }
+        ]
+    }
+}

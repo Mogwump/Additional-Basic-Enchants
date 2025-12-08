@@ -1,4 +1,17 @@
 {
+  "enchatment.interesting_enchantments.curse_of_fragility": "Curse Of Fragility",
+  "enchatment.interesting_enchantments.end_protection": "End Protection",
+  "enchatment.interesting_enchantments.experience": "Experience",
   "enchatment.interesting_enchantments.far_falling": "Far Falling",
-  "enchatment.interesting_enchantments.experience": "Experience"
+  "enchatment.interesting_enchantments.nether_protection": "Nether Protection",
+  "enchatment.interesting_enchantments.tough": "Tough",
+  "enchatment.interesting_enchantments.vigorous": "Vigorous",
+
+  "enchatment.interesting_enchantments.mod.eternal_starlight.starlight_protection": "Starlight Protection",
+
+  "enchatment.interesting_enchantments.mod.sgjourney.abydos_protection": "Abydos Protection",
+
+  "enchatment.interesting_enchantments.mod.stellaris.mars_protection": "Mars Protection",
+  "enchatment.interesting_enchantments.mod.stellaris.mercury_protection": "Mercury Protection",
+  "enchatment.interesting_enchantments.mod.stellaris.venus_protection": "Venus Protection"
 }

@@ -1,0 +1,31 @@
+{
+    "values": [
+        "interesting_enchantments:end_protection",
+        "interesting_enchantments:experience",
+        "interesting_enchantments:far_falling",
+        "interesting_enchantments:nether_protection",
+        "interesting_enchantments:tough",
+        "interesting_enchantments:vigorous",
+        {
+            "id": "interesting_enchantments:mod_compat/eternal_starlight/starlight_protection",
+            "required": false
+        },
+        {
+            "id": "interesting_enchantments:mod_compat/sgjourney/abydos_protection",
+            "required": false
+        },
+        {
+            "id": "interesting_enchantments:mod_compat/stellaris/mars_protection",
+            "required": false
+        },
+        {
+            "id": "interesting_enchantments:mod_compat/stellaris/mercury_protection",
+            "required": false
+        },
+        {
+            "id": "interesting_enchantments:mod_compat/stellaris/venus_protection",
+            "required": false
+        }
+    ],
+    "replace": false
+}
