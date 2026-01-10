@@ -5,5 +5,13 @@
   "enchatment.interesting_enchantments.far_falling": "Cat feet",
   "enchatment.interesting_enchantments.nether_protection": "Nether pwotecshun",
   "enchatment.interesting_enchantments.tough": "Tuffie wuffie",
-  "enchatment.interesting_enchantments.vigorous": "over nine lives"
+  "enchatment.interesting_enchantments.vigorous": "over nine lives",
+
+  "enchatment.interesting_enchantments.mod.eternal_starlight.starlight_protection": "starwight pwotecshun",
+
+  "enchatment.interesting_enchantments.mod.sgjourney.abydos_protection": "thwee moon wurld pwotecshun",
+
+  "enchatment.interesting_enchantments.mod.stellaris.mars_protection": "wed pwanet pwotecshun",
+  "enchatment.interesting_enchantments.mod.stellaris.mercury_protection": "hot pwanet pwotecshun",
+  "enchatment.interesting_enchantments.mod.stellaris.venus_protection": "foggy hot pwanet pwotecshun"
 }
